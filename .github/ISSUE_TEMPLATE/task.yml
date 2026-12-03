@@ -1,0 +1,29 @@
+name: Standart Görev
+description: Yeni bir görev, özellik veya hata kaydı oluştur
+title: "type(kapsam): "
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Özet
+      description: Bu görevin amacını ve ne yapılacağını kısaca açıklayın.
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Kabul Kriterleri
+      description: Görevin tamamlanmış sayılması için karşılanması gereken maddeler.
+      value: |
+        - [ ]
+    validations:
+      required: true
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Ek Bölümler
+      description: Gerekirse ek bilgiler ekleyebilirsiniz (Örn. Referanslar, Ekran Görüntüleri, Notlar).
+    validations:
+      required: false
