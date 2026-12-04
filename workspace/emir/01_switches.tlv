@@ -5,11 +5,8 @@
 
 // -------------------------- KODU AŞAĞIYA YAZIN ---------------------------
 	
-	assign slideswitch = {4'b1111,12'b0};
-	assign led[0] = slideswitch[15];
-	assign led[1] = slideswitch[14];
-	assign led[2] = slideswitch[13];
-	assign led[3] = slideswitch[12];
+	assign slideswitch = {12'b0, 4'b1111};
+	assign led         = {12'b0, slideswitch[3:0]};
 
 
 // -------------------------------------------------------------------------
