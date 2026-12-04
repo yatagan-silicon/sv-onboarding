@@ -5,16 +5,16 @@
 
 // -------------------------- KODU AŞAĞIYA YAZIN ---------------------------
 
-assign slideswitch = {10'b0, 2'b10, 2'b10, 2'b10};
+assign slideswitch = {14b0, 2'b10};
 
 // AND Kapısı
 assign led[4] = slideswitch[0] & slideswitch[1];
 
 //OR Kapısı
-assign led[2] = slideswitch[2] | slideswitch[3];
+assign led[2] = slideswitch[0] | slideswitch[1];
 
 // XOR Kapısı
-assign led[6] = slideswitch[4] ^ slideswitch[5];
+assign led[6] = slideswitch[0] ^ slideswitch[1];
 
 
 // -------------------------------------------------------------------------
