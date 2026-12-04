@@ -5,16 +5,16 @@
 
 // -------------------------- KODU AŞAĞIYA YAZIN ---------------------------
 
-	 assign slideswitch[0] = 1'b1;   
-	 assign slideswitch[1] = 1'b0; 
-         assign slideswitch[2:15] = 14'b0;
+    assign slideswitch[0] = 1'b1;   
+    assign slideswitch[1] = 1'b0; 
+    assign slideswitch[15:2] = 14'b0;
+                   
+    assign led[4] = slideswitch[0] & slideswitch[1];   
+    assign led[5] = slideswitch[0] | slideswitch[1];   
+    assign led[6]  = slideswitch[0] ^ slideswitch[1];   
 
-         assign led[4] = slideswitch[0] & slideswitch[1];   
-         assign led[5] = slideswitch[0] | slideswitch[1];   
-         assign led[6]  = slideswitch[0] ^ slideswitch[1];   
-
-         assign led[12:15] = 4'b0;
-	 assign led[0:8]   = 9'b0;
+    assign led[15:7] = 9'b0;
+    assign led[3:0] = 4'b0;
 
 
 // -------------------------------------------------------------------------
