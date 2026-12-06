@@ -1,0 +1,5 @@
+*.vvp
+*.out
+*.vcd
+*.fst
+obj_dir/
