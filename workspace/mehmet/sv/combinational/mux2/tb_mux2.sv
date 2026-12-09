@@ -19,7 +19,7 @@ module tb_mux2;
             {sel, a, b } = i[2:0];
             expected = sel ? b:a;
             #10;
-            if(y !== expected ) begin // olumlusu için === oluyor !== yuksek empidans
+            if(y !== expected ) begin // === (olumlu) ve !== (olumsuz) 4 durumlu (0, 1, x, z) birebir karşılaştırma yapar (z = yüksek empedans)
                 $error("FATL: a=%b, b=%b, sel=%b | expected=%b, got=%b", a, b, sel, expected, y);
 
                 errors++;
